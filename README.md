@@ -43,8 +43,7 @@ Bot de retransmisión en Python, corriendo bajo systemd en la misma infraestruct
 
 [![](https://skillicons.dev/icons?i=git)](#)
 
-### Ahora mismo
+### Actualidad
 
 Orientándome a seguridad por el lado práctico: endurecimiento de hosts, análisis de registros y
-análisis de malware. Me interesa más cómo fallan los sistemas en producción que cómo deberían
-comportarse.
+análisis de malware. 
