@@ -1,7 +1,3 @@
-<table>
-    <tr>
-        <td align="center" witdh="60%" style="border: none;">
-            <src img="/images/Icon1.web" witdh="300"> <br>
-        </td>
-    </tr>
-</table>
+<div align="center">
+  <img src="./Images/Icon1.webp" width="300" alt="Icono">
+</div>
