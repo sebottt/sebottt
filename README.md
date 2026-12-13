@@ -3,7 +3,7 @@
   <img src="./Images/Icon2.png" width="150" align="right" alt="Mano">
 
  
-  <img src="https://raw.githubusercontent.com/sebottt/sebottt/main/Images/stack-loop.gif?v=2" width="240" alt="STACK">
+  <img src="https://raw.githubusercontent.com/sebottt/sebottt/main/Images/stack-loop.gif?v=3" width="240" alt="STACK">
   
 </div>
 <br clear="all">
