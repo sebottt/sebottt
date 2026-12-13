@@ -7,3 +7,6 @@
   
 </div>
 <br clear="all">
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=css,html,js,ts,php,py,md" alt="CSS, HTML, JavaScript, TypeScript, PHP, Python y Markdown">
+</div>
